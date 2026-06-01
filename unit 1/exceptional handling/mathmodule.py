@@ -98,6 +98,7 @@ for angle in range(0, 360, 2):
     y = a * math.cos(math.radians(angle))
     x = b * math.sin(math.radians(angle))
     small.goto(x, y)
+    
 turtle.done()
 
 
